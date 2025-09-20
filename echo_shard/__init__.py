@@ -1,0 +1,1 @@
+"""Echo Shard game package."""
